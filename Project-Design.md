@@ -12,8 +12,19 @@ With ease of use in mind, the application is designed to follow an easy navigati
 *The following image demonstrates Application Process Flow Diagram of how a user may navigate the application and the processes performed by the application.*
 
 <p align="center">
-<img width="700" height="636" alt="image" src="https://github.com/user-attachments/assets/7d7e53c3-1726-43e6-869e-8d1392358b43" />
+<img width="700" height="636" alt="Process Flow Diagram" src="https://github.com/user-attachments/assets/7d7e53c3-1726-43e6-869e-8d1392358b43" />
 <p/>
 
 # Design and Implementation Approach
 
+Pocket Bookmark was developed as an Andriod mobile application usign React Native as an open-source framework option to build mobile applications. AppWrite was also selected for being an open-source option for BaaS platform that integrates seamlessly with React Native. React Native is for back-end and front-end development. Context and Hook components were used for data management and services, while custom components were created for the application's design and layout. 
+
+<p align="center">
+<img width="680" height="192" alt="Applicatio Architecture" src="https://github.com/user-attachments/assets/8c4375af-24ad-4625-a838-32e2d6049096" />
+<p/>
+
+React Native is for back-end and front-end development. Context and Hook components were used for data management and services, while custom components were created for the application's design and layout. 
+
+<p align="center">
+<img width="484" height="364" alt="High-Level Diagram" src="https://github.com/user-attachments/assets/294cbd0c-9e6f-47ac-a577-5df7fff9ad9b" />
+<p/>
