@@ -28,3 +28,7 @@ React Native is for back-end and front-end development. Context and Hook compone
 <p align="center">
 <img width="484" height="364" alt="High-Level Diagram" src="https://github.com/user-attachments/assets/294cbd0c-9e6f-47ac-a577-5df7fff9ad9b" />
 <p/>
+
+# Database Design
+
+Two database 
