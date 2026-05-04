@@ -31,4 +31,8 @@ React Native is for back-end and front-end development. Context and Hook compone
 
 # Database Design
 
-Two database 
+The application only tracks users and book entries; therefore, the database design is simplistic and constitutes of two databases for our two entities. To manage storage size required, many functionalities of the application will be performed and stored in sessions. React Context components will be used to create ad hold *library* and *books* list objecst for data manipulation.
+
+<p align="center">
+<img width="488" height="688" alt="Database Design and Management" src="https://github.com/user-attachments/assets/f31ef11d-fe0a-46a5-9aa7-453497d33e93" />
+<p/>
