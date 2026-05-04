@@ -6,6 +6,6 @@ Pocket Bookmark is a Android mobile application designed to mirror the functiona
 
 As an avid reader, my observations using various reading trackers available have made reading feel like a chore or overwhelming. I have also found myself reading reviews over reading book descriptions to decide my next reads. These have led me to zone in on trending books only. With the increase use of AI, many book reviews in these applications have been creates by bots and not honest readers. Finding myself always coming back to using paper reading logs, Pocket Bookmark will serve as a tool to track my books without ads, subscriptions, and overwhleming hype of trends. 
 
-<img width="522" height="525" alt="image" src="https://github.com/user-attachments/assets/994ca018-b314-48b5-a778-9034439e96a0" /> 
-<img width="500" height="525" alt="image" src="https://github.com/user-attachments/assets/2ef7b224-5bbc-49c1-8897-f44b2491e50e" />
+<img width="422" height="425" alt="image" src="https://github.com/user-attachments/assets/994ca018-b314-48b5-a778-9034439e96a0" /> 
+<img width="400" height="425" alt="image" src="https://github.com/user-attachments/assets/2ef7b224-5bbc-49c1-8897-f44b2491e50e" />
 
