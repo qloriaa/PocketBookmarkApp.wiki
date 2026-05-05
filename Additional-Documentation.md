@@ -20,11 +20,16 @@ The application's Expo URL will be provided in the terminal to enter in the app,
 <img width="535" height="296" alt="Expo code in terminal" src="https://github.com/user-attachments/assets/a89c0460-77ca-4ef8-8c08-574072b2108b" />
 <p/>
 
-## Project Proposal Document.
+## Project Proposal Document and Deliverables
 
-[CST-451-RS-ProjectProposal.docx](https://github.com/user-attachments/files/27336529/CST-451-RS-ProjectProposal.docx)
+[Project Proposal docx](https://github.com/user-attachments/files/27336529/CST-451-RS-ProjectProposal.docx)
 
 [Application Demonstration Video]()
+
+[Showcase Poster pdf](https://github.com/user-attachments/files/27380760/CST-452-RS-T5-CLC-ShowcasePoster-QuezadaG.pdf)
+
+[Project Presentation Powerpoint](https://docs.google.com/presentation/d/1y6kU9D6wQRIvr3m6Hs2cnEcTTVl6nJtMDwHCFUa5K3U/edit?usp=sharing)
+
 
 ## Project Requirements (GCU CST-451 and CST-452 Project)
 
